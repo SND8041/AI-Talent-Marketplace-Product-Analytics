@@ -2,7 +2,6 @@
 
 A synthetic product data science portfolio project that models an AI talent marketplace.
 
-**This project is not affiliated with Mercor and does not use real Mercor data.**
 
 ## Skills demonstrated
 
