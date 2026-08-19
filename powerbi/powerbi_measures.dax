@@ -1,0 +1,29 @@
+Applicants =
+DISTINCTCOUNT(Candidates[candidate_id])
+
+Interviewed Candidates =
+CALCULATE(
+    DISTINCTCOUNT(Candidates[candidate_id]),
+    Candidates[interviewed] = 1
+)
+
+Interview Rate Percentage =
+DIVIDE([Interviewed Candidates], [Applicants]) * 100
+
+Hires =
+CALCULATE(
+    DISTINCTCOUNT(Matches[candidate_id]),
+    Matches[hired] = 1
+)
+
+Applicant to Hire Rate Percentage =
+DIVIDE([Hires], [Applicants]) * 100
+
+Average Match Score =
+AVERAGE(Matches[match_score])
+
+Average Candidate Experience =
+AVERAGE(CandidateExperience[candidate_experience_score])
+
+Total Payout =
+SUM(Payouts[gross_payout_usd])
